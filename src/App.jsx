@@ -112,13 +112,17 @@ function App() {
               <div className="project-image-placeholder">
                 <Monitor size={64} />
               </div>
-              <h3 className="project-title">منصة تعليمية</h3>
-              <p className="project-desc">تطبيق ويب تعليمي يقدم دورات تفاعلية مع نظام اختبارات متكامل وتقييم آلي.</p>
+              <h3 className="project-title">منصة تعليمية متكاملة RTL</h3>
+              <p className="project-desc">منصة تعليمية متكاملة تدعم اتجاه اليمين لليسار (RTL) مع نظام بث فيديو آمن ومتقدم (HLS) لحماية المحتوى التعليمي.</p>
               <div className="project-tags">
-                <span className="tag">React.js</span>
-                <span className="tag">Node.js</span>
-                <span className="tag">MongoDB</span>
+                <span className="tag">React</span>
+                <span className="tag">Video HLS</span>
+                <span className="tag">Web</span>
               </div>
+              <a href="https://mostaql.com/portfolio/3702768-%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9-rtl-%D9%85%D8%B9-%D9%86%D8%B8%D8%A7%D9%85-%D8%A8%D8%AB-%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%A2%D9%85%D9%86-hls" target="_blank" rel="noreferrer" style={{marginTop: '1rem', color: 'var(--accent-blue)', display: 'flex', alignItems: 'center', gap: '0.5rem', fontWeight: 'bold'}}>
+                <ExternalLink size={16} />
+                عرض تفاصيل المشروع
+              </a>
             </div>
 
           </div>
