@@ -109,10 +109,8 @@ function App() {
             </div>
 
             <div className="project-card glass-panel">
-              <div className="project-image-placeholder">
-                <Monitor size={64} />
-              </div>
-              <h3 className="project-title">منصة تعليمية متكاملة RTL</h3>
+              <img src="/edu-platform.png" alt="منصة تعليمية" style={{ width: '100%', height: '200px', objectFit: 'cover', borderRadius: '8px', marginBottom: '1rem' }} />
+              <h3 className="project-title">أكاديمية المستقبل - منصة تعليمية RTL</h3>
               <p className="project-desc">منصة تعليمية متكاملة تدعم اتجاه اليمين لليسار (RTL) مع نظام بث فيديو آمن ومتقدم (HLS) لحماية المحتوى التعليمي.</p>
               <div className="project-tags">
                 <span className="tag">React</span>
